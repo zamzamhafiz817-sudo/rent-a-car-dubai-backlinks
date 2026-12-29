@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Rent A Car Dubai resources, car rental listings, UAE travel articles, business directories and online profiles.">
+<meta name="robots" content="index, follow">
+<title>Rent A Car Dubai | Backlink & Resource Directory</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,sans-serif;
+ background:#080e20;
+ color:#fff;
+ line-height:1.6;
+}
+.hero{
+ padding:75px 20px 55px;
+ text-align:center;
+ background:linear-gradient(125deg,#111c46,#402078,#087e9b);
+}
+.tag{
+ display:inline-block;
+ padding:7px 16px;
+ border:1px solid #ffffff55;
+ border-radius:30px;
+ color:#b5eaff;
+ font-size:13px;
+ margin-bottom:20px;
+}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.2}
+.hero p{
+ max-width:720px;
+ margin:18px auto;
+ color:#d9e6ff;
+ font-size:16px;
+}
+.stats{
+ display:flex;
+ justify-content:center;
+ gap:15px;
+ flex-wrap:wrap;
+ margin-top:30px;
+}
+.stat{
+ background:#ffffff18;
+ border:1px solid #ffffff30;
+ padding:15px 30px;
+ border-radius:14px;
+ min-width:140px;
+}
+.stat strong{display:block;font-size:27px;color:#65e5ff}
+.stat span{font-size:12px;color:#dce7ff}
+.container{max-width:1150px;margin:auto;padding:40px 20px}
+.section-title{font-size:25px;margin-bottom:10px}
+.subtitle{color:#aab8d4;margin-bottom:25px}
+.search{
+ width:100%;
+ padding:16px 20px;
+ border:1px solid #34466e;
+ background:#121d36;
+ color:white;
+ border-radius:12px;
+ outline:none;
+ font-size:16px;
+ margin-bottom:18px;
+}
+.search:focus{border-color:#4ed8ff}
+.filters{
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-bottom:28px;
+}
+.filter{
+ border:1px solid #34466e;
+ background:#14213c;
+ color:#cbd8f2;
+ border-radius:25px;
+ padding:10px 17px;
+ cursor:pointer;
+}
+.filter.active,.filter:hover{
+ background:linear-gradient(90deg,#087eae,#7136bd);
+ color:white;
+ border-color:transparent;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:17px;
+}
+.card{
+ background:linear-gradient(145deg,#172442,#10182c);
+ border:1px solid #2c3d60;
+ border-radius:15px;
+ padding:20px;
+ transition:.25s;
+ min-width:0;
+}
+.card:hover{
+ transform:translateY(-4px);
+ border-color:#39c8f5;
+ box-shadow:0 10px 28px #0005;
+}
+.card-top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+ margin-bottom:14px;
+}
+.number{color:#5ddfff;font-size:13px;font-weight:bold}
+.category{
+ font-size:10px;
+ background:#263c65;
+ color:#aeeaff;
+ padding:5px 9px;
+ border-radius:20px;
+}
+.card h3{
+ font-size:16px;
+ margin-bottom:9px;
+ overflow-wrap:anywhere;
+}
+.url{
+ font-size:12px;
+ color:#9aabc9;
+ overflow-wrap:anywhere;
+ margin-bottom:17px;
+}
+.visit{
+ display:inline-block;
+ text-decoration:none;
+ background:linear-gradient(90deg,#087eae,#7041c1);
+ color:white;
+ padding:9px 16px;
+ border-radius:8px;
+ font-size:13px;
+ font-weight:bold;
+}
+.visit:hover{opacity:.85}
+.empty{
+ display:none;
+ text-align:center;
+ padding:40px;
+ color:#aab8d4;
+}
+.info{
+ margin-top:45px;
+ padding:25px;
+ border:1px solid #34466e;
+ border-radius:15px;
+ background:#121d36;
+}
+.info h2{font-size:21px;margin-bottom:10px}
+.info p{color:#b8c6df;font-size:14px}
+footer{
+ text-align:center;
+ padding:28px 15px;
+ color:#9aabc9;
+ background:#060b18;
+ font-size:13px;
+}
+@media(max-width:600px){
+ .hero{padding:55px 17px 40px}
+ .container{padding:30px 15px}
+ .stat{padding:12px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+ <div class="tag">UAE AUTOMOTIVE & ONLINE RESOURCES</div>
+ <h1>Rent A Car Dubai<br>Backlink Directory</h1>
+ <p>
+ Discover online business listings, car rental resources,
+ Dubai travel articles, community profiles and useful web directories.
+ </p>
+ <div class="stats">
+  <div class="stat">
+   <strong id="total">0</strong>
+   <span>Submitted URLs</span>
+  </div>
+  <div class="stat">
+   <strong id="shown">0</strong>
+   <span>Showing Results</span>
+  </div>
+  <div class="stat">
+   <strong>UAE</strong>
+   <span>Resource Focus</span>
+  </div>
+ </div>
+</header>
+
+<main class="container">
+ <h2 class="section-title">Explore Online Resources</h2>
+ <p class="subtitle">Search the submitted links or filter them by category.</p>
+
+ <input class="search" id="search"
+ type="search" placeholder="🔍 Search websites, directories or profiles...">
+
+ <div class="filters" id="filters">
+  <button class="filter active" data-cat="All">All Links</button>
+  <button class="filter" data-cat="Car Rental & UAE">Car Rental & UAE</button>
+  <button class="filter" data-cat="Business Directories">Business Directories</button>
+  <button class="filter" data-cat="Profiles & Communities">Profiles & Communities</button>
+  <button class="filter" data-cat="Articles & Bookmarks">Articles & Bookmarks</button>
+  <button class="filter" data-cat="Other Resources">Other Resources</button>
+ </div>
+
+ <div class="grid" id="grid"></div>
+ <div class="empty" id="empty">No matching links found. Try another search.</div>
+
+ <section class="info">
+  <h2>About This Directory</h2>
+  <p>
+   This page organizes submitted online resources related to car rental,
+   Dubai business listings, automotive information, travel articles and
+   community platforms. It provides a convenient way to browse the collected
+   URLs in one place. Website availability and listing status may change.
+   Inclusion does not mean that a website has been independently verified
+   or endorses any business.
+  </p>
+ </section>
+</main>
+
+<footer>
+ © 2026 Rent A Car Dubai Resource Directory.
+ <br>Organized online resources for UAE visitors and readers.
+</footer>
+
+<script>
+const links = [
+"https://www.dibiz.com/jabil38971",
+"https://pxhere.com/en/photographer-me/5222290",
+"https://skrolli.fi/keskustelu/users/vemow38641/",
+"https://www.indiegogo.com/en/profile/greatdubai#/overview",
+"https://www.bandlab.com/greatdubai",
+"https://www.smea.org.au/car-hire-20or-minibus-rental/great-dubai-uae",
+"https://www.cargodirectory.co/customs-brokers/great-dubai-uae",
+"https://blogrags.com/blog-commenting/?unapproved=203580&moderation-hash=b788b4803ed2d56d2c104ea20b86dfe4#comment-203580",
+"https://a1wreckers1.blogspot.com/2021/08/cash-for-cars-sunshine-coast-where-you.html?sc=1798017703451#c6673442605179265625",
+"https://carwreckersexpert.blogspot.com/2018/12/how-car-wrecker-and-car-removal-service.html?sc=1798017813032#c2732317236030504847",
+"https://carremovalssydney.blogspot.com/2013/07/car-removal-sydney-scrapping-off-heavy.html?sc=1798017852880#c1062146935501842435",
+"https://rcddubaicarrentalguide.blogspot.com/2026/12/affordable-car-rental-in-dubai-find.html?sc=1798018098154#c1177350093103043924",
+"https://articleshubb.web.app/post/gratbubai",
+"https://frendvibe.com/blogs/55641/How-to-Find-the-Best-Deals-on-Cars-Properties-and",
+"https://unatalk.site/read-blog/10767_new-year-2027-i",
+"https://bizdirectoryinfo.com/listings13800615/website",
+"https://adirectorysubmit.com/listings13843260/website",
+"https://ebiz-directory.com/listings1383318/website",
+"https://www.bookmarkingfree.com/story/welcome-to-great-dubai-real-estate-cars-jobs-classified",
+"https://www.free-socialbookmarking.com/story/welcome-to-great-dubai-real-estate-cars-jobs-classified",
+"https://www.indiehackers.com/post/the-right-people-are-out-there-so-why-is-finding-them-still-so-difficult-Z3gI6UgVu8bcHOSyULpx",
+"https://medium.com/@zamzamhafiz817/great-dubai-backlink-list-5dd67b976082?postPublishedType=initial",
+"https://www.localedirectory.com/business-marketing/great-dubai",
+"https://www.dirdirectory.com/dirfloortime-practitioner-dir-expert/great-dubai",
+"https://app.talkshoe.com/user/greatdubai_uae",
+"https://wakelet.com/@greatdubai_uae",
+"https://www.yumpu.com/user/greatdubaiuae",
+"https://www.fanart-central.net/user/greatdubaiuae/profile",
+"https://protocol.ooo/en/users/great-dubai",
+"https://cashcarremovalsperth.blogspot.com/2019/10/want-to-get-cash-for-your-unwanted-cars-in-perth-take-into-consideration-these-elements.html?sc=1798097429569#c5044865320434671992",
+"https://carpediempagereview.blogspot.com/2017/04/get-to-know-what-does-company-do-which_362.html?sc=1798097471622#c68636301728377701",
+"https://cashforcarsperthblog.blogspot.com/2017/04/buy-well-maintained-used-cars-with-us_26.html?sc=1798097508320#c6250932124499227385",
+"https://www.blogger.com/comment/fullpage/post/37353051/1598793682837950047",
+"https://instantcashforcarlogan.blogspot.com/2023/10/embrace-change-benefits-of-selling-your.html?sc=1798097613040#c7284574493726147800",
+"https://carwreckershastings2.blogspot.com/2025/07/car-wreckers-hastings-get-top-cash-for.html?sc=1798097638019#c6015552490901210280",
+"https://meeroautorecyclers.blogspot.com/2025/06/looking-for-used-auto-parts-near-me.html?sc=1798097668177#c9147402145272103497",
+"https://codimd.camba.coop/s/9GTysYbddV#Important-Things-to-Check-Before-Buying-a-Used-Car",
+"https://medium.com/@rsfpackagin/exploring-dubai-online-marketplaces-car-rentals-and-smarter-travel-2f99a5a40983?postPublishedType=initial",
+"https://autoinsighthub01.blogspot.com/2026/11/rent-convertible-car-in-dubai-your-roof.html?sc=1798179939709#c4952658957025453851",
+"https://toprentdubaiuae.blogspot.com/2022/12/top-rent-dubai.html?sc=1798179976617#c5493211684972585482",
+"https://carentalindubai.blogspot.com/2026/09/how-to-choose-right-car-rental-in-dubai.html?sc=1798180013891#c8283100705900003722",
+"https://tripjohncarrental.blogspot.com/2018/02/best-luxury-cars-for-rent-in-dubai.html?sc=1798180042238#c5815574973963726484",
+"https://sell-car-rentals.blogspot.com/2024/03/exploring-monthly-car-rental-options-in.html?sc=1798180065757#c7062411508645581371",
+"https://uniquetourindubai.blogspot.com/2020/03/tourists-prefer-to-choose-monthly-car.html?sc=1798180105177#c110951504200899339",
+"https://kingdomrentacar1.blogspot.com/2026/09/looking-for-no-deposit-car-rental-in.html?sc=1798180156977#c2888598450290077114",
+"https://alnemrrentacar.blogspot.com/2026/08/best-weekly-car-rental-deals-in-al.html?sc=1798180180179#c4202198759130332527",
+"https://ottomobilitydmcc.blogspot.com/2025/03/top-10-luxurious-hotels-in-dubai-for.html?sc=1798180192988#c886545691450713490",
+"https://autoinsighthub01.blogspot.com/2026/12/arabic-and-english-on-one-website.html?sc=1798180232482#c8120209413321822297",
+"https://cool-directory.com/listings1365122/great-dubai",
+"https://deepodirectory.com/listings13788669/great-dubai",
+"https://directory-store.com/listings13772440/great-dubai",
+"https://www.smallbizblog.net/business-services/great-dubai-uae-marketplace",
+"https://www.americasmallbiz.com/business-services/great-dubai",
+"https://www.bizbangboom.com/business-services/great-dubai",
+"https://forumweb.hosting/members/greatdubai12.64306/#about",
+"https://www.designspiration.com/megala9123/",
+"https://homediyreno.com/blogs/8508/New-Year-2027-in-Dubai-Celebrations-Travel-Ideas-and-Places",
+"https://buyerseller.xyz/user/greatdubai12/",
+"https://forum.eset.com/profile/125158-great-dubai-uae/tab-field_core_pfield_11/",
+"https://padlet.com/greatdubai2",
+"https://lifeinsys.com/user/greatdubai12",
+"https://www.discoverthesprings.com/top-level-category/great-dubai-uae",
+"https://www.insidelouisville.com/other-services/great-dubai-uae",
+"https://www.homepros411.com/business-services/great-dubai-uae",
+"https://support.bitspower.com/support/user/Great+Dubai+UAE",
+"https://blackhatseouae.blogspot.com/2026/09/arabic-seo-services-grow-your-business.html?sc=1798279463848#c3809601291654508102",
+"https://ballcapblog.blogspot.com/2010/09/cap-care-mold-mildew-removal.html?sc=1798279577741#c111567721942142928",
+"https://thestrategicmarketer.blogspot.com/2020/04/how-can-spotify-build-brand-equity-when.html?sc=1798279612204#c4740535000043506675",
+"https://shiftexperts.blogspot.com/2018/01/guide-on-handling-fragile-items-while-moving.html?sc=1798279828795#c696584489084200517",
+"https://adminjames.blogspot.com/2013/03/exam-centres.html?sc=1798279876629#c3782872610752593989",
+"https://chauffeurservicelondonblog.blogspot.com/2018/02/the-benefits-associated-with-chauffeur.html?sc=1798279899375#c5451676995230625038",
+"https://www.hugedomains.com/domain_profile.cfm?d=classifiedarabia.com",
+"https://echobookmarks.com/story22436868/great-dubai-uae",
+"https://bookmarksden.com/story22670989/great-dubai-uae",
+"https://madbookmarks.com/story22521363/great-dubai-uae",
+"https://bookmarkhard.com/story22508688/great-dubai-uae",
+"https://raterun.net/directory/other/dubai-un/rent-a-car-dubai-dubai-1/",
+"https://review.gymbuddynow.com/great-dubai-rental-car/",
+"https://www.furpawsonly.ca/profile/ibrahimkhilgikhan1095323/profile",
+"https://goopit.mn.co/members/43285237",
+"https://guidelign.mn.co/members/43285326",
+"https://isleplace.mn.co/members/43285348",
+"https://bitcoin-sv.mn.co/members/43285492",
+"https://allinton-engineering-trading-pte-ltd.mn.co/members/43285560",
+"https://hunger-hurts-hub.mn.co/members/43285599",
+"https://newdayrp.com/members/great-dubai-rental-car.110308/#about",
+"https://www.twosapp.com/@rentacardubai",
+"https://dubaibeachdrives.blogspot.com/2026/10/common-mistakes-when-renting-luxury-car.html?sc=1798454567923#c7131776849131162682",
+"https://headwayrentacardubai.blogspot.com/2026/12/can-you-rent-car-in-dubai-using-indian.html?sc=1798454672525#c1744648349428882688",
+"https://rrgrentacar.blogspot.com/2026/11/compact-suv-vs-sedan-for-city-driving.html?sc=1798454700501#c40738224863876478",
+"https://dubaidrivenotes.blogspot.com/2026/10/why-dubai-is-perfect-city-for.html?sc=1798454729959#c1975461284085757692",
+"https://luxarycarrental21.blogspot.com/p/why-are-luxury-cars-quieter-than-many.html?sc=1798454757433#c4712397902582185375",
+"https://royalsmartlimousinedubai.blogspot.com/2017/08/experience-luxury-travel-save-money-do.html?sc=1798454876390#c1447654407005235696",
+"https://hkafrica.com/blogs/19934/Welcome-2027-in-Dubai-Explore-the-City-and-Make-Your",
+"https://www.hiddenbridgegolf.com/profile/ibrahimkhilgikhan1062254/profile",
+"https://motion-gallery.net/users/1117444",
+"https://websolutionprovider.mn.co/members/43295821",
+"https://phat4life.mn.co/members/43295843",
+"https://codefling.com/great-dubai-rental-car?tab=field_core_pfield_1",
+"https://participation.touraine.fr/profiles/rent_a_car_dubai/activity",
+"https://protocol.ooo/ja/users/greatdubairentalcar",
+"https://www.blogvarient.com/profile/rentacardubai",
+"https://coolors.co/u/great_dubai_rental_car",
+"https://www.mushrooming.fi/en/listings/2095330-rent-a-car-in-dubai-a-simple-guide-for-visitors-and-residents",
+"https://www.ehbact.com/business-professional-services/great-dubai-rental-car",
+"https://www.freewebmarks.com/user/5JzbwjaY1kOA",
+"https://www.pbookmarking.com/story/rent-a-car-dubai-8",
+"https://www.letsdobookmark.com/story/great-dubai-rental-car",
+"https://www.sbookmarking.com/story/great-dubai-rental-car",
+"https://abdul12121.blogspot.com/2026/12/experience-thrilling-drives-with-sports.html?sc=1798534937440#c1300096915232474790",
+"https://slinecarrental.blogspot.com/2026/12/audi-car-rental-dubai-experience-luxury.html?sc=1798534965211#c5723403609858317894",
+"https://topcarsdubai.blogspot.com/2026/01/range-rover-rental-in-dubai.html?sc=1798535001519#c6932231437458319323",
+"https://abdul12121.blogspot.com/2026/12/experience-luxury-and-performance-with.html?sc=1798535024319#c7623790702672280933",
+"https://luxurytransfertips.blogspot.com/2026/05/best-hotels-and-resorts-in-fujairah.html?sc=1798535111505#c5904497601955104651",
+"https://egpmotorsports.blogspot.com/2026/06/best-selling-products.html?sc=1798535189541#c57464366516436339",
+"https://www.yplocal.com/business-professional-services/rent-a-car-uae",
+"https://www.choice.directory/accountants/rent-a-car-dubai",
+"https://hashnode.com/@rentacarduba",
+"https://thangs.com/designer/ibrahimkhilgikhan10",
+"https://pad.deutsche-chorjugend.de/s/t2tAsA25w"
+];
+
+function getCategory(url){
+ const u=url.toLowerCase();
+ if(/rent|car|dubai|chauffeur|auto|motor|vehicle|uae/.test(u))
+  return "Car Rental & UAE";
+ if(/directory|listing|business|biz|local|smea|cargo/.test(u))
+  return "Business Directories";
+ if(/blog|medium|bookmark|story|article|post|yumpu|codimd/.test(u))
+  return "Articles & Bookmarks";
+ if(/profile|user|members|forum|bandlab|wakelet|padlet|indiegogo|talkshoe|designspiration/.test(u))
+  return "Profiles & Communities";
+ return "Other Resources";
+}
+
+function getTitle(url){
+ try{
+  const u=new URL(url);
+  let path=u.pathname.split("/").filter(Boolean).pop() || u.hostname;
+  path=decodeURIComponent(path).replace(/\.[a-z0-9]+$/i,"");
+  return path.replace(/[-_]/g," ").replace(/\b\w/g,c=>c.toUpperCase()).slice(0,65);
+ }catch(e){return url}
+}
+
+const grid=document.getElementById("grid");
+const search=document.getElementById("search");
+const empty=document.getElementById("empty");
+let active="All";
+
+document.getElementById("total").textContent=links.length;
+
+function render(){
+ const q=search.value.toLowerCase();
+ const filtered=links.filter(url=>{
+  const cat=getCategory(url);
+  return (active==="All" || active===cat) &&
+   (url.toLowerCase().includes(q)||getTitle(url).toLowerCase().includes(q));
+ });
+ document.getElementById("shown").textContent=filtered.length;
+ empty.style.display=filtered.length?"none":"block";
+ grid.innerHTML=filtered.map((url,i)=>{
+  const cat=getCategory(url);
+  return `
+   <article class="card">
+    <div class="card-top">
+     <span class="number">RESOURCE #${links.indexOf(url)+1}</span>
+     <span class="category">${cat}</span>
+    </div>
+    <h3>${getTitle(url)}</h3>
+    <p class="url">${url.replace(/^https?:\/\//,"").split("/")[0]}</p>
+    <a class="visit" href="${url}" target="_blank" rel="nofollow noopener noreferrer">Visit Website ↗</a>
+   </article>`;
+ }).join("");
+}
+
+document.querySelectorAll(".filter").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  active=btn.dataset.cat;
+  render();
+ });
+});
+search.addEventListener("input",render);
+render();
+</script>
+</body>
+</html>
